@@ -1,0 +1,53 @@
+canonical_identifier: bkk:krp/KR6j0432/v1
+canonical_location: https://kanripo.org/bkk/KR6j0432/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 勝軍不動明王四十八使者祕密成就儀軌
+  identifiers:
+    alt_id:
+    - T21n1205
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1205.xml
+    old_id: T21n1205
+  edition:
+    short: bkk
+editions:
+- short: Ｂ
+  label: Ｂ
+  source_xml_id: wit1
+- short: Ａ
+  label: Ａ
+  source_xml_id: wit2
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 原
+  label: 原
+  source_xml_id: wit3
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0432_000.yaml, hash: 'sha256:ffc4eaedc280284ae1a41a8ff1406d06a11ef17176a3d88974ce7990b4dcf88c'}
+  - {seq: 1, filename: KR6j0432_001.yaml, hash: 'sha256:0a771726b5ddff541518e3e97b4ecb7d55147b72e07980b3621aa3cecfbb9bcc'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0432_001.markers.yaml, hash: 'sha256:bc56ae8cb8797b99baa5da2eb9d5d2659dce09844444bca0b048244bcf7b449f'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0432_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 6402
+  label: '勝軍不動明王四十八使者祕密
+
+    成就儀軌一卷'
+  type: juan
+  level: 1
+hash: sha256:ed5e8d02f6b2efa3aad3f87e49e37448b1847e6a1895683b53705a15c53f000d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
