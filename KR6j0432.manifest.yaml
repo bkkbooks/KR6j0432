@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0432_000.yaml, hash: 'sha256:ffc4eaedc280284ae1a41a8ff1406d06a11ef17176a3d88974ce7990b4dcf88c'}
-  - {seq: 1, filename: KR6j0432_001.yaml, hash: 'sha256:0a771726b5ddff541518e3e97b4ecb7d55147b72e07980b3621aa3cecfbb9bcc'}
+  - {seq: 1, filename: KR6j0432_001.yaml, hash: 'sha256:94894341471eb4f36c23b373a2738bbf62df0b34f91dcb4f4d5d88b4440e5442'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0432_001.markers.yaml, hash: 'sha256:bc56ae8cb8797b99baa5da2eb9d5d2659dce09844444bca0b048244bcf7b449f'}
+  - {seq: 0, role: markers, filename: assets/KR6j0432_000.markers.yaml, hash: 'sha256:72f933e5301bc9141cb701c4588c421d5a5aeda5d424da15151010126d5ec8e9'}
+  - {seq: 1, role: markers, filename: assets/KR6j0432_001.markers.yaml, hash: 'sha256:30360ea46e5aa44c7c203c010f1065b458ca4130c4de4cb89411f57a981c87c8'}
 table_of_contents:
 - ref:
     seq: 1
@@ -47,7 +48,4 @@ table_of_contents:
     成就儀軌一卷'
   type: juan
   level: 1
-hash: sha256:ed5e8d02f6b2efa3aad3f87e49e37448b1847e6a1895683b53705a15c53f000d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:e84dde07811ccbc51adfb58e7debfe128d1f8642a9aa024f9cf536b77650accc
