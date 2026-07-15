@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0432/v1
 canonical_location: https://kanripo.org/bkk/KR6j0432/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 勝軍不動明王四十八使者祕密成就儀軌
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0432_000.yaml, hash: 'sha256:ffc4eaedc280284ae1a41a8ff1406d06a11ef17176a3d88974ce7990b4dcf88c'}
-  - {seq: 1, filename: KR6j0432_001.yaml, hash: 'sha256:94894341471eb4f36c23b373a2738bbf62df0b34f91dcb4f4d5d88b4440e5442'}
+  - {seq: 1, filename: KR6j0432_001.yaml, hash: 'sha256:ece32943fa161018476974bfc7ad6e05cac9bbe5c10b669e9321ded22034832f'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0432_000.markers.yaml, hash: 'sha256:72f933e5301bc9141cb701c4588c421d5a5aeda5d424da15151010126d5ec8e9'}
-  - {seq: 1, role: markers, filename: assets/KR6j0432_001.markers.yaml, hash: 'sha256:30360ea46e5aa44c7c203c010f1065b458ca4130c4de4cb89411f57a981c87c8'}
+  - {seq: 1, role: markers, filename: assets/KR6j0432_001.markers.yaml, hash: 'sha256:6017b814dfa5635b0ef6f5571eaae0ed04b363ee754fe6a2e70c3cb9cee06d8d'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,4 +48,7 @@ table_of_contents:
     成就儀軌一卷'
   type: juan
   level: 1
-hash: sha256:e84dde07811ccbc51adfb58e7debfe128d1f8642a9aa024f9cf536b77650accc
+hash: sha256:b2ace3f4f49d804d2e49751d64c57e9b6886e1ad47f29f6ee315eba2e0a3b73b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
